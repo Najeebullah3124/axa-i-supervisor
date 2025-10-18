@@ -1,0 +1,78 @@
+{
+  "sample_type": "database_log_entries",
+  "description": "Raw database log entries with timestamps and layer IDs",
+  "timestamp": "2025-10-18T09:11:11.298489+00:00",
+  "total_logs": 8,
+  "logs": [
+    {
+      "log_id": "2c41c795-a9c4-44ee-a95a-d526fc438112",
+      "layer_id": "demo_layer_1",
+      "decision_id": "unknown",
+      "user_id": "system",
+      "action_type": "validate_logic",
+      "status": "completed",
+      "confidence_score": 0.8,
+      "processing_time_ms": 0,
+      "timestamp": "2025-10-18T09:11:11.298232",
+      "metadata": {
+        "layer_id": "demo_layer_1"
+      }
+    },
+    {
+      "log_id": "45e4bb9a-fe52-4e28-8218-2d5cf854622a",
+      "layer_id": "demo_layer_1",
+      "decision_id": "unknown",
+      "user_id": "system",
+      "action_type": "detect_bias",
+      "status": "completed",
+      "confidence_score": 0.0,
+      "processing_time_ms": 0,
+      "timestamp": "2025-10-18T09:11:11.298273",
+      "metadata": {
+        "layer_id": "demo_layer_1"
+      }
+    },
+    {
+      "log_id": "d914baef-9d00-4646-9d80-b40ed7543bed",
+      "layer_id": "demo_layer_1",
+      "decision_id": "unknown",
+      "user_id": "system",
+      "action_type": "verify_legality",
+      "status": "completed",
+      "confidence_score": 0.0,
+      "processing_time_ms": 0,
+      "timestamp": "2025-10-18T09:11:11.298299",
+      "metadata": {
+        "layer_id": "demo_layer_1"
+      }
+    },
+    {
+      "log_id": "a166e07d-24e2-4517-ab65-d2d2b760594e",
+      "layer_id": "demo_layer_1",
+      "decision_id": "DEC_LOAN_APPLICATION_1760778671",
+      "user_id": "user_12345",
+      "action_type": "record_decision",
+      "status": "completed",
+      "confidence_score": 0.0,
+      "processing_time_ms": 0,
+      "timestamp": "2025-10-18T09:11:11.298324",
+      "metadata": {
+        "layer_id": "demo_layer_1"
+      }
+    },
+    {
+      "log_id": "b8344ea2-6e19-4ff2-a53a-6e3ea2c9e4eb",
+      "layer_id": "demo_layer_1",
+      "decision_id": "unknown",
+      "user_id": "system",
+      "action_type": "validate_logic",
+      "status": "completed",
+      "confidence_score": 0.8,
+      "processing_time_ms": 0,
+      "timestamp": "2025-10-18T09:11:11.298400",
+      "metadata": {
+        "layer_id": "demo_layer_1"
+      }
+    }
+  ]
+}

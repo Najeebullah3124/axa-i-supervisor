@@ -1,0 +1,86 @@
+{
+  "sample_type": "decision_processing_results",
+  "description": "Complete decision processing results for multiple scenarios",
+  "timestamp": "2025-10-18T09:11:11.298485+00:00",
+  "total_scenarios": 2,
+  "results": {
+    "loan_application": {
+      "decision_id": "DEC_LOAN_APPLICATION_1760778671",
+      "user_id": "user_12345",
+      "decision_type": "loan_approval",
+      "final_status": "rejected",
+      "processing_time_ms": 0,
+      "validation": {
+        "is_valid": false,
+        "confidence_score": 0.8,
+        "issues": [
+          "Missing critical fields: user_id, decision_type"
+        ],
+        "recommendations": [],
+        "layer_id": "demo_layer_1",
+        "timestamp": "2025-10-18 09:11:11.298198"
+      },
+      "bias_detection": {
+        "has_bias": false,
+        "bias_types": [],
+        "bias_score": 0.0,
+        "affected_groups": [],
+        "mitigation_suggestions": [],
+        "layer_id": "demo_layer_1",
+        "timestamp": "2025-10-18 09:11:11.298260"
+      },
+      "legality": {
+        "is_legal": true,
+        "compliance_score": 1.0,
+        "regulations_checked": [
+          "ADA"
+        ],
+        "violations": [],
+        "recommendations": [],
+        "layer_id": "demo_layer_1",
+        "timestamp": "2025-10-18 09:11:11.298290"
+      },
+      "timestamp": "2025-10-18T09:11:11.298319",
+      "layer_id": "demo_layer_1"
+    },
+    "insurance_claim": {
+      "decision_id": "DEC_INSURANCE_CLAIM_1760778671",
+      "user_id": "user_67890",
+      "decision_type": "claim_processing",
+      "final_status": "rejected",
+      "processing_time_ms": 0,
+      "validation": {
+        "is_valid": false,
+        "confidence_score": 0.8,
+        "issues": [
+          "Missing critical fields: user_id, decision_type"
+        ],
+        "recommendations": [],
+        "layer_id": "demo_layer_1",
+        "timestamp": "2025-10-18 09:11:11.298383"
+      },
+      "bias_detection": {
+        "has_bias": false,
+        "bias_types": [],
+        "bias_score": 0.0,
+        "affected_groups": [],
+        "mitigation_suggestions": [],
+        "layer_id": "demo_layer_1",
+        "timestamp": "2025-10-18 09:11:11.298418"
+      },
+      "legality": {
+        "is_legal": true,
+        "compliance_score": 1.0,
+        "regulations_checked": [
+          "ADA"
+        ],
+        "violations": [],
+        "recommendations": [],
+        "layer_id": "demo_layer_1",
+        "timestamp": "2025-10-18 09:11:11.298442"
+      },
+      "timestamp": "2025-10-18T09:11:11.298463",
+      "layer_id": "demo_layer_1"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "sample_type": "validation_summary",
+  "description": "Summary of all validation processes",
+  "timestamp": "2025-10-18T09:11:11.298490+00:00",
+  "summary": {
+    "total_decisions": 2,
+    "approved_decisions": 0,
+    "flagged_decisions": 0,
+    "rejected_decisions": 2,
+    "average_confidence_score": 0.8,
+    "average_bias_score": 0.0,
+    "average_compliance_score": 1.0
+  }
+}
